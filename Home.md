@@ -1,5 +1,3 @@
-# DiGi.EPW Wiki
-
 A parser and weather analyzer for EnergyPlus Weather (EPW) files, providing hourly climate parameters (solar radiation, wind speed, dry-bulb temperature) for thermal simulation engines.
 
 * **Target Framework:** `netstandard2.0`
